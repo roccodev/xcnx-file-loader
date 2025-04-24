@@ -35,7 +35,7 @@ const GAME_CONFIGS: [(Game, GameConfig); 4] = [
     (
         Game::Xcxde,
         GameConfig {
-            offset_lookup: 0x013c9dc0, // Last update: 1.0.1
+            offset_lookup: 0x013ba080, // Last update: 1.0.2
             top_level_blacklist: &["sts.ard", "sts.arh", "movie", "sound"],
         },
     ),
