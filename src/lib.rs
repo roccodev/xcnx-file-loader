@@ -14,14 +14,14 @@ const GAME_CONFIGS: [(Game, GameConfig); 4] = [
     (
         Game::Xc2,
         GameConfig {
-            offset_lookup: 0x006b287c, // Last update: 2.1.0
+            offset_lookup: 0x006b30fc, // Last update: 3.0.0
             top_level_blacklist: &["bf2.arh", "bf2.ard", "stream"],
         },
     ),
     (
         Game::Torna,
         GameConfig {
-            offset_lookup: 0x006b2768, // Last update: 1.0.2
+            offset_lookup: 0x006b30fc, // Last update: 2.0.0
             top_level_blacklist: &["ira.arh", "ira.ard", "stream"],
         },
     ),
