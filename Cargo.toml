@@ -1,6 +1,6 @@
 [package]
 name = "xcnx-file-loader"
-version = "2.0.2"
+version = "2.0.3"
 authors = ["RoccoDev <hey@rocco.dev>"]
 edition = "2021"
 license = "gpl-3.0"

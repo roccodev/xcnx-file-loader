@@ -28,7 +28,7 @@ const GAME_CONFIGS: [(Game, GameConfig); 4] = [
     (
         Game::Xc3,
         GameConfig {
-            offset_lookup: 0x01257798, // Last update: 2.2.0
+            offset_lookup: 0x012583e8, // Last update: 3.0.0
             top_level_blacklist: &["bf3.ard", "bf3.arh", "movie", "sound"],
         },
     ),
